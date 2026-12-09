@@ -8,14 +8,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
       rel="stylesheet">
 </head>
-<body class="my-2 md:my-4 mx-0">
+<body class="max-w-[1500px] mx-auto px-4">
   <header class="w-full bg-white ">
     
-    <nav class="flex justify-between items-center  h-[80px] mx-30 ">
+    <nav class="flex justify-between items-center h-[80px] px-4 md:px-6 lg:mx-30">
       <div>
         <h1 class="font-logo  text-5xl text-purple-700 ">Anti</h1>
       </div>
-      <div class="bg-gray-100 px-[25px] py-[20px] rounded-full">
+      <div class=" bg-gray-100 px-[25px] py-[20px] rounded-full">
         <ul class="flex gap-9 font-sans">
         <li class="hover:text-purple-700 transition"><a href="#">Home</a></li>
         <li class="hover:text-purple-700 transition"><a href="#">Menu</a></li>
@@ -27,14 +27,15 @@
       </div>
     
       <div class="flex gap-4 items-center">
-        <span class="material-symbols-outlined color-black">
-        person
+        <span class="material-symbols-outlined hidden lg:block">
+         person
         </span>
-        <span class="material-symbols-outlined color-black">
+
+        <span class="material-symbols-outlined hidden lg:block">
         shopping_cart
         </span>
         <button class="bg-purple-700 text-white px-2 py-1 rounded-full">Order Now</button>
-        <button class="flex items-center justify-center">
+        <button class="flex items-center justify-center lg:hidden">
             <span class="material-symbols-outlined text-3xl">
             menu
             </span>
@@ -76,6 +77,125 @@
 
     </section>
   </main>
+
+
+
+
+
+
+
+  <section class="mt-16 mx-auto max-w-[1350px] px-4">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 bg-[#f8f5fc] border border-gray-200 rounded-[28px]  py-8 px-5">
+      <div class="flex flex-col items-center text-center py-5 lg:py-2 lg:border-r border-gray-200">
+        <img
+    src="https://antibakery.vercel.app/_next/image?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FShijastk%2Fant-bakary%40main%2Fpublic%2Fimages%2Ficon-cake.png&w=128&q=75"
+    alt="Cake Icon" class="w-16 h-16 object-contain">
+    <h1 class="text-purple-800 font-semibold text-xl mt-3">Freshly Baked</h1>
+    <p class="text-gray-600 mt-3 leading-7">
+      Everyday fresh from 
+      our oven to you.
+    </p>
+      </div>
+
+      <div class="flex flex-col items-center text-center py-5 lg:py-2 lg:border-r border-gray-200">
+        <img
+    src="https://antibakery.vercel.app/_next/image?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FShijastk%2Fant-bakary%40main%2Fpublic%2Fimages%2Ficon-bowl.png&w=128&q=75" class="w-16 h-16 object-contain">
+    <h1 class="text-purple-800 font-semibold text-xl mt-3">Premium Ingredients</h1>
+    <p class="text-gray-600 mt-3 leading-7">
+      We use the finest
+       quality ingredients.
+    </p>
+      </div>
+
+      <div class="flex flex-col items-center text-center py-5 lg:py-2 lg:border-r border-gray-200">
+        <img src="https://antibakery.vercel.app/_next/image?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FShijastk%2Fant-bakary%40main%2Fpublic%2Fimages%2Ficon-whisk.png&w=128&q=75" class="w-16 h-16 object-contain">
+        <h1 class="text-purple-800 font-semibold text-xl mt-3">100% Handmade</h1>
+    <p class="text-gray-600 mt-3 leading-7">
+      Made with care 
+      by our bakers.
+    </p>
+      </div>
+
+      <div class="flex flex-col items-center text-center py-5 lg:py-2 ">
+        <img src="https://antibakery.vercel.app/_next/image?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FShijastk%2Fant-bakary%40main%2Fpublic%2Fimages%2Ficon-scooter.png&w=128&q=75" class="w-16 h-16 object-contain">
+        <h1 class="text-purple-800 font-semibold text-xl mt-3">
+          Fast Delivery
+
+    </h1 >
+    <p class="text-gray-600 mt-3 leading-7">
+      Quick & safe delivery
+       at your doorstep.
+    </p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="max-w-[1350px] mx-auto px-4 mt-16">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-7">
+      <!-- Left Banner -->
+      <div class=" relative bg-[#674BA8] rounded-[28px] h-[455px] overflow-hidden flex items-center">
+        <div class="relative z-10 text-white pl-8 md:pl-12 max-w-[55%]">
+          <h1 class="font-serif text-4xl md:text-5xl leading-tight">Sweet<br>Delights</h1>
+          <h3 class="font-sans font-bold text-lg mt-3">For every moment</h3>
+          <p class="font-sans text-sm md:text-base leading-7 mt-5">From classic cookies to decadent cakes, we have treats for every craving.</p>
+          <button class="bg-white text-black rounded-full px-7 py-4 mt-7 hover:bg-gray-200 transition">Explore Menu</button>
+
+        </div>
+
+        <div>
+          <img src="https://antibakery.vercel.app/_next/image?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FShijastk%2Fant-bakary%40main%2Fpublic%2Fimages%2Fcookies.jpg&w=640&q=75"
+          class="absolute right-0 bottom-0 w-[52%] h-full object-contain object-right-bottom">
+
+
+        </div>
+
+      </div>
+
+      <!-- Right Banner -->
+      <div class="relative  bg-[#FCE1EB] rounded-[28px] h-[455px] overflow-hidden flex items-center">
+        <div class="relative z-10 pl-8 md:pl-12 max-w-[60%]">
+        <h2 class="font-serif text-2xl md:text-3xl">Deal <span class="italic text-pink-500">of</span> the Day
+        </h2>
+        <h6 class="font-sans text-5xl md:text-7xl font-bold text-[#F05270] mt-5">20%OFF</h6>
+        <h4 class="font-sans font-bold text-3xl mt-3">On All Pastries</h4>
+        <button class="bg-pink-300 text-black rounded-full px-7 py-4 mt-7  hover:bg-pink-600 transition shadow-lg">Grab The Deal</button>
+
+      
+      </div>
+      <div>
+        <img src="https://antibakery.vercel.app/_next/image?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FShijastk%2Fant-bakary%40main%2Fpublic%2Fimages%2Fpastry.jpg&w=384&q=75"
+        class="absolute right-0 bottom-0 w-[52%] h-full object-contain object-right-bottom">
+      </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <section>
     <div class="flex justify-between items-center mt-10 mx-30">
       <div>
